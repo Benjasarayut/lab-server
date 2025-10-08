@@ -43,6 +43,7 @@ available (true|false)
 maxPrice (ราคาไม่เกิน)
 
 ตัวอย่างทดสอบ
+```
 curl http://localhost:3000/api/foods
 curl "http://localhost:3000/api/foods?search=ผัด"
 curl "http://localhost:3000/api/foods?category=แกง"
@@ -51,7 +52,7 @@ curl "http://localhost:3000/api/foods?maxSpicy=3"
 curl http://localhost:3000/api/foods/1
 curl http://localhost:3000/api/foods/random
 curl http://localhost:3000/api/stats
-
+```
 โครงสร้างไฟล์
 
 server.js – ตั้งค่าแอป + routes + docs
