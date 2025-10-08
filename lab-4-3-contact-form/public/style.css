@@ -75,20 +75,14 @@ button {
   font-weight: 500;
   transition: background 0.3s;
 }
-
-button:hover {
-  background: #375acb;
-}
+button:hover { background: #375acb; }
 
 /* ปุ่มทดสอบ API */
 section button {
   background: #009ef7;
   margin-right: 6px;
 }
-
-section button:hover {
-  background: #007ad9;
-}
+section button:hover { background: #007ad9; }
 
 /* ข้อความผลลัพธ์ */
 pre#apiResults {
@@ -101,23 +95,7 @@ pre#apiResults {
 }
 
 /* ส่วนทดสอบ API */
-section {
-  margin-top: 30px;
-}
-
-/* สัญลักษณ์หัวข้อ */
-h1::before {
-  content: "📞";
-}
-h2:nth-of-type(1)::before {
-  content: "📬";
-}
-h2:nth-of-type(2)::before {
-  content: "⭐";
-}
-h2:nth-of-type(3)::before {
-  content: "🧪";
-}
+section { margin-top: 30px; }
 
 /* ✅ ฟอร์มส่งสำเร็จ / error (optional ใช้ในอนาคต) */
 .success {
@@ -127,7 +105,6 @@ h2:nth-of-type(3)::before {
   border-radius: 6px;
   color: #155724;
 }
-
 .error {
   border-left: 5px solid #dc3545;
   background: #f8d7da;

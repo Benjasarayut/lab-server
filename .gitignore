@@ -1,10 +1,10 @@
-# Node projects (ทุก lab)
+# Node
+node_modules/
 **/node_modules/
-# ขยะระบบ
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env / misc
+.env
 .DS_Store
-Thumbs.db
-# env/secret
-**/.env
-# logs/temp
-**/*.log
-**/*.tmp
