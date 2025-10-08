@@ -1,0 +1,137 @@
+/* 🎨 ฟอนต์และพื้นหลัง */
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f5f8ff;
+  color: #333;
+  margin: 0;
+  padding: 30px;
+  line-height: 1.6;
+}
+
+/* 🏷️ หัวเรื่องหลัก */
+h1 {
+  font-size: 28px;
+  color: #2a4b8d;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* หัวเรื่องย่อย */
+h2 {
+  font-size: 20px;
+  color: #222;
+  border-left: 5px solid #2a4b8d;
+  padding-left: 10px;
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* กล่องฟอร์ม */
+form {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  margin-top: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* input / textarea */
+input, textarea {
+  font-size: 15px;
+  padding: 10px 12px;
+  border: 1px solid #ccd4e0;
+  border-radius: 8px;
+  flex: 1;
+  min-width: 180px;
+  outline: none;
+  transition: all 0.2s;
+}
+
+textarea {
+  min-height: 60px;
+  resize: vertical;
+}
+
+input:focus, textarea:focus {
+  border-color: #4e73df;
+  box-shadow: 0 0 0 2px rgba(78, 115, 223, 0.2);
+}
+
+/* ปุ่มส่ง */
+button {
+  background: #4e73df;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #375acb;
+}
+
+/* ปุ่มทดสอบ API */
+section button {
+  background: #009ef7;
+  margin-right: 6px;
+}
+
+section button:hover {
+  background: #007ad9;
+}
+
+/* ข้อความผลลัพธ์ */
+pre#apiResults {
+  background: #111;
+  color: #0f0;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 15px;
+  overflow-x: auto;
+}
+
+/* ส่วนทดสอบ API */
+section {
+  margin-top: 30px;
+}
+
+/* สัญลักษณ์หัวข้อ */
+h1::before {
+  content: "📞";
+}
+h2:nth-of-type(1)::before {
+  content: "📬";
+}
+h2:nth-of-type(2)::before {
+  content: "⭐";
+}
+h2:nth-of-type(3)::before {
+  content: "🧪";
+}
+
+/* ✅ ฟอร์มส่งสำเร็จ / error (optional ใช้ในอนาคต) */
+.success {
+  border-left: 5px solid #28a745;
+  background: #e8f9ee;
+  padding: 10px 15px;
+  border-radius: 6px;
+  color: #155724;
+}
+
+.error {
+  border-left: 5px solid #dc3545;
+  background: #f8d7da;
+  padding: 10px 15px;
+  border-radius: 6px;
+  color: #721c24;
+}

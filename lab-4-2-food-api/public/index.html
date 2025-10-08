@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Food API Demo</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 900px; margin: 24px auto; }
+    h1 { margin-bottom: 12px; }
+    .endpoint { background: #f5f5f7; padding: 12px; border-radius: 10px; margin: 12px 0; }
+    button { padding:10px 14px; border:0; border-radius:8px; cursor:pointer; background:#0d6efd; color:#fff; }
+    button:hover { opacity:.9 }
+    #result { white-space:pre-wrap; background:#111; color:#0f0; padding:14px; border-radius:10px; min-height:120px; }
+  </style>
+</head>
+<body>
+  <h1>🍜 Food API Demo</h1>
+
+  <div class="endpoint">
+    <button onclick="hit('/api/foods')">ดูเมนูทั้งหมด</button>
+    <button onclick="hit('/api/foods?search=ผัด')">ค้นหา “ผัด”</button>
+    <button onclick="hit('/api/foods?category=แกง')">หมวด “แกง”</button>
+    <button onclick="hit('/api/foods?vegetarian=true')">มังสวิรัติ</button>
+    <button onclick="hit('/api/foods/1')">เมนู ID 1</button>
+    <button onclick="hit('/api/stats')">สถิติ</button>
+    <button onclick="hit('/api/docs')">Docs</button>
+  </div>
+
+  <h3>ผลลัพธ์</h3>
+  <div id="result">คลิกปุ่มเพื่อเรียก API</div>
+
+  <script>
+    async function hit(url){
+      const box = document.getElementById('result');
+      box.textContent = 'Loading ' + url + ' ...';
+      try {
+        const res = await fetch(url);
+        const data = await res.json();
+        box.textContent = JSON.stringify(data, null, 2);
+      } catch(e){
+        box.textContent = 'Error: ' + e.message;
+      }
+    }
+  </script>
+</body>
+</html>

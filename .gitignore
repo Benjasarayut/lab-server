@@ -1,0 +1,10 @@
+# Node projects (ทุก lab)
+**/node_modules/
+# ขยะระบบ
+.DS_Store
+Thumbs.db
+# env/secret
+**/.env
+# logs/temp
+**/*.log
+**/*.tmp

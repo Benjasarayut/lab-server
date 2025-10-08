@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <title>📞 Contact & Feedback</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>📞 Contact & Feedback</h1>
+
+  <section>
+    <h2>📬 ฟอร์มติดต่อ</h2>
+    <form id="contactForm" onsubmit="submitContactForm(); return false;">
+      <input name="name" id="name" placeholder="ชื่อเต็ม" required />
+      <input name="email" id="email" placeholder="อีเมล" required />
+      <input name="subject" id="subject" placeholder="หัวข้อ" required />
+      <textarea name="message" id="message" placeholder="ข้อความ" required></textarea>
+      <input name="phone" id="phone" placeholder="เบอร์โทร (ไม่บังคับ)" />
+      <input name="company" id="company" placeholder="บริษัท (ไม่บังคับ)" />
+      <button type="submit" id="contactSubmit">ส่งข้อความ</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>⭐ ให้คะแนน / Feedback</h2>
+    <form id="feedbackForm" onsubmit="submitFeedbackForm(); return false;">
+      <label>คะแนน (1-5): <input type="number" name="rating" id="rating" min="1" max="5" value="3" required></label>
+      <textarea name="comment" id="comment" placeholder="แสดงความคิดเห็น..." required></textarea>
+      <input name="email" id="fbEmail" placeholder="อีเมล (ไม่บังคับ)">
+      <button type="submit" id="feedbackSubmit">ส่งความคิดเห็น</button>
+    </form>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>🧪 ทดสอบ API</h2>
+    <button onclick="loadContacts()">โหลดรายชื่อ Contact</button>
+    <button onclick="loadFeedbackStats()">โหลดสถิติ Feedback</button>
+    <button onclick="loadAPIStatus()">สถานะระบบ</button>
+    <pre id="apiResults"></pre>
+  </section>
+
+  <!-- ชี้ให้ตรงกับไฟล์จริง -->
+  <script src="script.js" defer></script>
+</body>
+</html>
